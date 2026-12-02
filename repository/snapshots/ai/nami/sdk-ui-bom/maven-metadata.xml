@@ -3,10 +3,11 @@
   <groupId>ai.nami</groupId>
   <artifactId>sdk-ui-bom</artifactId>
   <versioning>
-    <latest>2.10.0-snapshot</latest>
+    <latest>2.11.0.0-snapshot</latest>
     <versions>
       <version>2.10.0-snapshot</version>
+      <version>2.11.0.0-snapshot</version>
     </versions>
-    <lastUpdated>20261026022823</lastUpdated>
+    <lastUpdated>20261202024436</lastUpdated>
   </versioning>
 </metadata>
